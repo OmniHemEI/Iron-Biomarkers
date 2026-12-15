@@ -48,4 +48,4 @@ If you use this code, please cite:
 Adhya A, Banerjee N, Chatterjee P. Context-Aware Hematological Intelligence: I. Utility and Discordance of Iron Biomarkers in Anemia. *ACS Digital Medical Engineering* (submitted).
 
 ## Contact
-Prathit Chatterjee (corresponding author): prathit.chatterjee@ihub-data.iiit.ac.in
+Prathit Chatterjee (corresponding author): prathit.chatterjee@ihub-data.iiit.ac.in, prathit@omnihemei.com
